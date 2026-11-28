@@ -1,0 +1,18 @@
+{"cursor": 1, "event": "await", "values": ["A", "dry"]}
+{"cursor": 2, "event": "memo", "values": ["B", "occupied"]}
+{"cursor": 3, "event": "ack", "values": ["curtain", "open-35"]}
+{"cursor": 4, "event": "humidity", "values": ["P1", "A", 1, 91, [0, 25]]}
+{"cursor": 5, "event": "humidity", "values": ["P2", "B", 2, 76, [0, 25]]}
+{"cursor": 6, "event": "offline", "values": ["curtain", 1]}
+{"cursor": 7, "event": "wind", "values": ["outside", 12]}
+{"cursor": 8, "event": "request", "values": ["fan", "A", 24]}
+{"cursor": 9, "event": "request", "values": ["fan", "C", 8]}
+{"cursor": 10, "event": "readback", "values": ["curtain", 1, 80]}
+{"cursor": 11, "event": "air", "values": ["fan", "AB", 27]}
+{"cursor": 12, "event": "temperature", "values": ["P2", "B", 2, 15, [27, 35]]}
+{"cursor": 13, "event": "readback", "values": ["curtain", 2, 10]}
+{"cursor": 14, "event": "temperature", "values": ["P2", "B", 2, 18, [36, 65]]}
+{"cursor": 15, "event": "reopen_request", "values": ["B"]}
+{"cursor": 16, "event": "humidity", "values": ["P2", "B", 2, 73, [36, 65]]}
+{"cursor": 17, "event": "occupied", "values": ["B", "cold-sensitive", [0, 66]]}
+{"cursor": 18, "event": "reopen_request", "values": ["C"]}

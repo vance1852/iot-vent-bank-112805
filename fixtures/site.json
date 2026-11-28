@@ -1,0 +1,27 @@
+{
+  "zones": {
+    "A": {
+      "min_c": 13,
+      "max_dew": 82,
+      "layer": 1
+    },
+    "B": {
+      "min_c": 17,
+      "max_dew": 78,
+      "layer": 2
+    },
+    "C": {
+      "min_c": 15,
+      "max_dew": 85,
+      "layer": 2
+    }
+  },
+  "links": {
+    "AB": "curtain",
+    "C": "independent"
+  },
+  "fan": {
+    "shared_lps": 30
+  },
+  "stable_window_s": 20
+}
